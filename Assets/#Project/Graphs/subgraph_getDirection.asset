@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e66c6366d904e98bc83428217d4fd7, type: 3}
+  m_Name: subgraph_getDirection
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptGraphAsset
+  _data:
+    _json: '{"graph":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[{"hasDefaultValue":false,"defaultValue":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"},"_type":"UnityEngine.Vector3","key":"A","label":null,"summary":null,"hideLabel":false},{"hasDefaultValue":false,"defaultValue":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"},"_type":"UnityEngine.Vector3","key":"B","label":null,"summary":null,"hideLabel":false}],"valueOutputDefinitions":[{"_type":"UnityEngine.Vector3","key":"direction","label":"|A-B|","summary":null,"hideLabel":false}],"title":"get
+      direction","summary":null,"pan":{"x":-301.8991,"y":-199.9322},"zoom":1.0,"elements":[{"defaultValues":{},"position":{"x":-541.0,"y":-197.0},"guid":"a84e1deb-db6e-4a28-ad2a-4930e695c26a","$version":"A","$type":"Unity.VisualScripting.GraphInput","$id":"12"},{"defaultValues":{},"position":{"x":26.0,"y":-203.0},"guid":"430d411a-8f58-4852-800a-7cf66689ab8b","$version":"A","$type":"Unity.VisualScripting.GraphOutput","$id":"14"},{"defaultValues":{},"position":{"x":-367.0,"y":-199.0},"guid":"8258dbdb-145b-4f9c-8830-cdf539043ca4","$version":"A","$type":"Unity.VisualScripting.GenericSubtract","$id":"16"},{"defaultValues":{},"position":{"x":-188.0,"y":-201.0},"guid":"9543e365-3c38-403b-93fc-5671419a2169","$version":"A","$type":"Unity.VisualScripting.Vector3Normalize","$id":"18"},{"sourceUnit":{"$ref":"16"},"sourceKey":"difference","destinationUnit":{"$ref":"18"},"destinationKey":"input","guid":"c90297d9-074b-4d86-9cc1-939969d15ee1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"A","destinationUnit":{"$ref":"16"},"destinationKey":"minuend","guid":"1d89db4e-0952-41c2-a870-0cd1c1ea3acb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"B","destinationUnit":{"$ref":"16"},"destinationKey":"subtrahend","guid":"c5cdb0df-9db1-4b7e-808e-6fb64e3f7f13","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"18"},"sourceKey":"output","destinationUnit":{"$ref":"14"},"destinationKey":"direction","guid":"8f2d515e-cfd9-42bf-83e0-18088ee71595","$type":"Unity.VisualScripting.ValueConnection"}],"$version":"A"}}'
+    _objectReferences: []
